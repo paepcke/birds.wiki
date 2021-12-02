@@ -7,3 +7,7 @@
 
 **Outcome:** failed because too much information was lost:
 
+From Tableau file powerResultProbabilities: the Y axis is probabilities, X is time. Orange is ground truth call occurs. Blue: ground truth no call.
+
+![Probabilities are Spread](https://user-images.githubusercontent.com/622252/144501297-2bad8016-bcac-4880-a288-a76cbe19b012.png)
+
