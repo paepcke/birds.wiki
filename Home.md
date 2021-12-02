@@ -11,3 +11,9 @@ From Tableau file powerResultProbabilities: the Y axis is probabilities, X is ti
 
 ![Probabilities are Spread](https://user-images.githubusercontent.com/622252/144501297-2bad8016-bcac-4880-a288-a76cbe19b012.png)
 
+**Next:** a richer description of a spectral time frame than min/max/median, etc. Ideas:
+- Spectral flatness
+- Or a line of power values:
+
+![Richer Representation of Spectrum During One Time Frame](https://user-images.githubusercontent.com/622252/144502036-6ec267f2-c607-46d0-aec6-2ba9273d68e0.png)
+
