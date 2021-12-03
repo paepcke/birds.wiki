@@ -17,3 +17,10 @@ From Tableau file powerResultProbabilities: the Y axis is probabilities, X is ti
 
 ![Richer Representation of Spectrum During One Time Frame](https://user-images.githubusercontent.com/622252/144502036-6ec267f2-c607-46d0-aec6-2ba9273d68e0.png)
 
+**Wiener Entropy (Spectral Flatness)
+
+Image of CMTO spectro with red line Wiener entropy computed in SignalAnalyzer module. Peaks indicate high noise, i.e. absence of bird call or other systematic signal.
+
+![image](https://user-images.githubusercontent.com/622252/144672801-ea060ecb-32be-4aad-b544-0e63f6d2ec36.png)
+
+
