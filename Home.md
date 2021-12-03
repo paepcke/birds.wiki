@@ -23,4 +23,15 @@ Image of CMTO spectro with red line Wiener entropy computed in SignalAnalyzer mo
 
 ![image](https://user-images.githubusercontent.com/622252/144672801-ea060ecb-32be-4aad-b544-0e63f6d2ec36.png)
 
+** Four Characteristics of Sound
 
+From paper:
+
+Four characteristics of sound for two different sound examples: 
+
+
+![image](https://user-images.githubusercontent.com/622252/144676041-c4ebd28c-9f16-497c-92a9-4c867b428f8b.png)
+
+- The Wiener entropy is like spectral flatness, measured 0-1 with 1 being noise. But they expand dynamic range via the log: log(1) == 0; log(0) == -inf. So Wiener entropy is generally 0...-inf.
+
+- Spectral continuity is measured across small areas of the spectrum: 1.4 msx 43 Hz. If a contour (i.e. a horizontal streak in the spectrum, such as a harmonic) continues across five consecutive pixels (pixels that have at least one common corner), it crosses a section of 7 ms215 Hz. On a scale of 0–1, continuity is 1 when all the frequency contours of a time window are continuous and 0 when none of the contours is continuous.
